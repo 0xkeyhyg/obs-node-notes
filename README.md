@@ -9,3 +9,9 @@ signature work before the observer moved in.
 Heights are sealed heights from the local API. Disk is `/home` usage.
 
 ## Log
+
+### 2026-08-17 23:34
+
+- peer count 12
+- sealed height 172,191,307, peers 14, disk 12%
+- rss 1158 MB
