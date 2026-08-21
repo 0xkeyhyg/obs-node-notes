@@ -30,3 +30,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - restart after oom, raised limits: oom killed the process at 03:12; badger cache cut to 512 MB, restarted, height recovered from WAL
 - rss 1017 MB
+
+### 2026-08-20 22:20
+
+- sealed height 172,556,537, peers 10, disk 13%
+- rss 1387 MB
