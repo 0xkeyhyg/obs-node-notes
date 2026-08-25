@@ -41,3 +41,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - rpc probe ok
 - sealed height 172,647,844, peers 12, disk 13%
 - rss 1143 MB
+
+### 2026-08-24 23:19
+
+- sealed height 172,739,151, peers 9, disk 13%
+- rss 1469 MB
