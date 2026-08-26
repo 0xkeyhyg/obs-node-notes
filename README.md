@@ -52,3 +52,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - peer count drop after restart
 - peers 14 -> 9 after restart, back to 13 within 6m
 - rss 1412 MB
+
+### 2026-08-25 21:13
+
+- resync from snapshot: state rebuilt from the current spork snapshot; old datadir archived
+- rss 1186 MB
