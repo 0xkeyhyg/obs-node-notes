@@ -57,3 +57,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - resync from snapshot: state rebuilt from the current spork snapshot; old datadir archived
 - rss 1186 MB
+
+### 2026-08-25 22:44
+
+- sealed height 173,013,074, peers 8, disk 14%
+- rss 1409 MB
