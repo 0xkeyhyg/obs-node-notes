@@ -62,3 +62,9 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - sealed height 173,013,074, peers 8, disk 14%
 - rss 1409 MB
+
+### 2026-08-26 00:07
+
+- checkpoint write timing
+- checkpoint write 1.8 s, WAL 41 MB between flushes
+- rss 1095 MB
