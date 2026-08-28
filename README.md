@@ -68,3 +68,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - checkpoint write timing
 - checkpoint write 1.8 s, WAL 41 MB between flushes
 - rss 1095 MB
+
+### 2026-08-27 23:12
+
+- sealed height 173,195,688, peers 12, disk 15%
+- rss 1297 MB
