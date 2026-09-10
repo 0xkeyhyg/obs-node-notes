@@ -90,3 +90,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - log rotation tweak
 - rotated at 200 MB, kept 5
 - rss 1464 MB
+
+### 2026-09-09 22:14
+
+- sealed height 173,560,918, peers 14, disk 16%
+- rss 1166 MB
