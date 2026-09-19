@@ -95,3 +95,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - sealed height 173,560,918, peers 14, disk 16%
 - rss 1166 MB
+
+### 2026-09-19 10:01
+
+- sealed height 173,652,225, peers 12, disk 16%
+- rss 1380 MB
