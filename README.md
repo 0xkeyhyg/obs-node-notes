@@ -100,3 +100,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - sealed height 173,652,225, peers 12, disk 16%
 - rss 1380 MB
+
+### 2026-09-21 21:57
+
+- stalled 4m, peer churn: no new blocks for 4m, 6 peers dropped in 90s; reconnect recovered without restart
+- rss 1131 MB
