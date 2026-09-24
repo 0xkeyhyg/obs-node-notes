@@ -105,3 +105,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - stalled 4m, peer churn: no new blocks for 4m, 6 peers dropped in 90s; reconnect recovered without restart
 - rss 1131 MB
+
+### 2026-09-23 23:29
+
+- restart, same config: restart to clear peer churn; same config, no data loss
+- rss 973 MB
