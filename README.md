@@ -110,3 +110,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 
 - restart, same config: restart to clear peer churn; same config, no data loss
 - rss 973 MB
+
+### 2026-09-26 11:45
+
+- sealed height 173,926,148, peers 8, disk 17%
+- rss 1104 MB
