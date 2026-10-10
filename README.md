@@ -121,3 +121,9 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - version bump 0.52.0
 - sealed height 174,017,455, peers 13, disk 17%
 - rss 1473 MB
+
+### 2026-10-10 11:20
+
+- observer api probe
+- local REST answers getBlockByHeight in 3 ms
+- rss 1451 MB
