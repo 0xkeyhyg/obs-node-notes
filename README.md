@@ -127,3 +127,10 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - observer api probe
 - local REST answers getBlockByHeight in 3 ms
 - rss 1451 MB
+
+### 2026-10-18 15:40
+
+- eth: fallback endpoint
+- primary returned 429 on 12% of calls, switched to fallback
+- endpoint read-only, no keys on host
+- rss 1002 MB
