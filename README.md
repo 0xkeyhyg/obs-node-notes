@@ -134,3 +134,9 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - primary returned 429 on 12% of calls, switched to fallback
 - endpoint read-only, no keys on host
 - rss 1002 MB
+
+### 2026-11-07 11:37
+
+- eth: height 21.4m
+- endpoint read-only, no keys on host
+- rss 1117 MB
