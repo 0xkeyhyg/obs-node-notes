@@ -140,3 +140,10 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - eth: height 21.4m
 - endpoint read-only, no keys on host
 - rss 1117 MB
+
+### 2026-11-18 22:04
+
+- eth: prune to 3 days
+- prune window 3 days, db 61 GB -> 38 GB
+- endpoint read-only, no keys on host
+- rss 1236 MB
