@@ -147,3 +147,9 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - prune window 3 days, db 61 GB -> 38 GB
 - endpoint read-only, no keys on host
 - rss 1236 MB
+
+### 2026-11-20 23:15
+
+- flow: mainnet bootstrap
+- sealed height 174,565,726, peers 9
+- rss 2610 MB
