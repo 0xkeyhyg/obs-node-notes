@@ -153,3 +153,8 @@ Heights are sealed heights from the local API. Disk is `/home` usage.
 - flow: mainnet bootstrap
 - sealed height 174,565,726, peers 9
 - rss 2610 MB
+
+### 2026-12-01 22:09
+
+- flow: sealed tip 174,565,727, peers 9
+- rss 2610 MB
